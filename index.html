@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hardik Soni - Full Stack Developer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div id="loader" class="loader">
+      <div class="loader-content">
+        <div class="loader-rings">
+          <div class="ring"></div>
+          <div class="ring"></div>
+          <div class="ring"></div>
+        </div>
+        <div class="loader-logo">Hardik Soni</div>
+        <div class="loader-bar">
+          <div class="loader-progress"></div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const progressBar = document.querySelector('.loader-progress');
+      const loader = document.getElementById('loader');
+      
+      progressBar.addEventListener('animationend', function() {
+        loader.classList.add('hidden');
+      });
+    </script>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <a href="#home" class="logo">Hardik Soni</a>
+
+          <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+
+          <div class="hamburger">
+            <i class="fas fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="hero-greeting">
+              <span class="greeting-text">👋 Hello, I'm</span>
+            </div>
+            <h1 class="hero-title">Hardik Soni</h1>
+            <div class="hero-titles">
+              <h2 class="hero-subtitle">Full-Stack Developer</h2>
+              <h3 class="hero-subtitle-alt">MERN Stack Developer</h3>
+            </div>
+            <p class="hero-description">
+              I build fast, scalable, and user-centric web applications.
+              Currently exploring AI integrations and microservices.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">
+                <span>View my work</span>
+                <i class="fas fa-arrow-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                <span>Let's talk</span>
+                <i class="fas fa-comment"></i>
+              </a>
+              <a href="resume/HardikSoni-Resume.pdf" class="btn btn-hire" id="hireMeBtn" download>
+    <span class="btn-hire-text">Hire Me</span>
+    <span class="btn-hire-hover">Download CV <i class="fas fa-download"></i></span>
+</a>
+            </div>
+            <div class="hero-social">
+              <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-stack-overflow"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrapper">
+            <div class="hero-image-container">
+              <div class="floating-shape shape-1"></div>
+              <div class="floating-shape shape-2"></div>
+              <div class="floating-shape shape-3"></div>
+              <div class="hero-image">
+                <img
+                  src="images/Profile_image.jpg"
+                  alt="Hardik Soni"
+                  id="profileImage"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bg-pattern"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>About Me</h2>
+          <div class="underline"></div>
+        </div>
+
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              I'm Hardik, a full-stack developer with
+              <span class="highlight">4+ years</span> of experience turning
+              ideas into robust digital solutions. I started coding during
+              college and never stopped — from small business websites to
+              complex dashboard applications.
+            </p>
+            <p>
+              I believe clean code is just the beginning; performance,
+              accessibility, and user delight are what make a product stand out.
+              When I'm not coding, I contribute to open source, mentor junior
+              devs, or go trekking.
+            </p>
+            <div class="about-location">
+              <i class="fas fa-map-marker-alt"></i>
+              <span
+                >based in Surat, India - open for On site | remote
+                opportunities</span
+              >
+            </div>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">4+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">30+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">12</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">⭐ 5.0</div>
+              <div class="stat-label">Client Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section with Glassmorphism Cards -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2>Technical Skills</h2>
+          <div class="underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-card">
+            <div class="skill-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3>Frontend</h3>
+            <ul>
+              <li>
+                <i class="fas fa-check-circle"></i> HTML5, CSS3, JavaScript
+                (ES6+)
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> React, Next.js, Vue (basic)
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Tailwind, Bootstrap, SASS
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Responsive & mobile-first
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-card glass-card">
+            <div class="skill-icon">
+              <i class="fas fa-server"></i>
+            </div>
+            <h3>Backend</h3>
+            <ul>
+              <li><i class="fas fa-check-circle"></i> Node.js, Express, PHP</li>
+              <li>
+                <i class="fas fa-check-circle"></i> Python (Flask, Django basic)
+              </li>
+              <li><i class="fas fa-check-circle"></i> RESTful APIs, GraphQL</li>
+              <li><i class="fas fa-check-circle"></i> .NET, JWT, sessions</li>
+            </ul>
+          </div>
+
+          <div class="skill-card glass-card">
+            <div class="skill-icon">
+              <i class="fas fa-database"></i>
+            </div>
+            <h3>Database & DevOps</h3>
+            <ul>
+              <li>
+                <i class="fas fa-check-circle"></i> MongoDB, MySQL, PostgreSQL
+              </li>
+              <li><i class="fas fa-check-circle"></i> Redis, Firebase</li>
+              <li><i class="fas fa-check-circle"></i> Docker, Kubernetes</li>
+              <li>
+                <i class="fas fa-check-circle"></i> AWS (EC2, S3), Vercel,
+                Netlify
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-card glass-card">
+            <div class="skill-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>Tools & Workflow</h3>
+            <ul>
+              <li><i class="fas fa-check-circle"></i> Git, GitHub, GitLab</li>
+              <li><i class="fas fa-check-circle"></i> Postman, Figma, Slack</li>
+              <li><i class="fas fa-check-circle"></i> Agile / Scrum</li>
+              <li>
+                <i class="fas fa-check-circle"></i> Unit testing (Jest, Mocha)
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section with Carousel Slider -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <div class="underline"></div>
+        </div>
+
+        <div class="projects-carousel-wrapper">
+          <button class="carousel-arrow carousel-arrow-left" id="prevProject">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+
+          <div class="carousel-viewport">
+            <div class="projects-carousel-track">
+              <div class="project-card" data-url="file:///G:/full%20stack%20development%20-%20Hardik/front-end%20development/04_BOOTSTRAP/9287-BizPage/index.html#HOME">
+                <div class="project-image">
+                  <img src="images/BizPage.jpeg" alt="BizPage" />
+                </div>
+                <div class="project-content">
+                  <h3>BizPage</h3>
+                  <p>A sleek, Bootstrap-powered business site with interactive JS features and a fully responsive layout.</p>
+                  <div class="project-tags">
+                    <span class="project-tag">HTML</span>
+                    <span class="project-tag">Bootstrap</span>
+                    <span class="project-tag">JavaScript</span>
+                  </div>
+                  <div class="project-actions">
+                    
+                    <button class="project-btn project-live-btn" onclick="window.open('file:///G:/full%20stack%20development%20-%20Hardik/front-end%20development/04_BOOTSTRAP/9287-BizPage/index.html#HOME', '_blank')">
+                      <span>Live Demo</span>
+                      <i class="fas fa-external-link-alt"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card" data-url="file:///G:/full%20stack%20development%20-%20Hardik/front-end%20development/04_BOOTSTRAP/FreshCart%20-%20E-commerce/index.html">
+                <div class="project-image">
+                  <img src="images/FreshCart.jpeg" alt="FreshCart" />
+                </div>
+                <div class="project-content">
+                  <h3>FreshCart - E-Commerce</h3>
+                  <p>A sleek, responsive grocery e-commerce storefront with modern UI components and an intuitive shopping flow.</p>
+                  <div class="project-tags">
+                    <span class="project-tag">Vue</span>
+                    <span class="project-tag">API</span>
+                    <span class="project-tag">MySQL</span>
+                  </div>
+                  <div class="project-actions">
+                    
+                    <button class="project-btn project-live-btn" onclick="window.open('file:///G:/full%20stack%20development%20-%20Hardik/front-end%20development/04_BOOTSTRAP/FreshCart%20-%20E-commerce/index.html', '_blank')">
+                      <span>Live Demo</span>
+                      <i class="fas fa-external-link-alt"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card" data-url="file:///G:/full%20stack%20development%20-%20Hardik/front-end%20development/05_JAVASCRIPT/05_JavaScript/Weather%20app/index.html">
+                <div class="project-image">
+                  <img src="images/Weather_Forecast.jpeg" alt="Weather App" />
+                </div>
+                <div class="project-content">
+                  <h3>Weather Forecast</h3>
+                  <p>API-driven weather web app  providing real-time local forecasts and Geo-location with a modern, responsive interface.</p>
+                  <div class="project-tags">
+                    <span class="project-tag">React</span>
+                    <span class="project-tag">JavaScript</span>
+                    <span class="project-tag">API</span>
+                    <span class="project-tag">CSS3 (Glassmorphism)</span>
+                  </div>
+                  <div class="project-actions">
+                    
+                    <button class="project-btn project-live-btn" onclick="window.open('file:///G:/full%20stack%20development%20-%20Hardik/front-end%20development/05_JAVASCRIPT/05_JavaScript/Weather%20app/index.html', '_blank')">
+                      <span>Live Demo</span>
+                      <i class="fas fa-external-link-alt"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card" data-url="file:///G:/full%20stack%20development%20-%20Hardik/front-end%20development/05_JAVASCRIPT/05_JavaScript/Github%20-%20project/index.html">
+                <div class="project-image">
+                  <img src="images/Github finder.jpeg" alt="Github Profile Finder" />
+                </div>
+                <div class="project-content">
+                  <h3>Github Profile Finder</h3>
+                  <p>API-driven application to instantly search and visualize GitHub developer profiles and account statistics.</p>
+                  <div class="project-tags">
+                    <span class="project-tag">Async/Await</span>
+                    <span class="project-tag">JavaScript</span>
+                    <span class="project-tag">Github API</span>
+                    <span class="project-tag">Dark UI</span>
+                    <span class="project-tag">CSS3 (Glassmorphism)</span>
+                  </div>
+                  <div class="project-actions">
+                    
+                    <button class="project-btn project-live-btn" onclick="window.open('file:///G:/full%20stack%20development%20-%20Hardik/front-end%20development/05_JAVASCRIPT/05_JavaScript/Github%20-%20project/index.html', '_blank')">
+                      <span>Live Demo</span>
+                      <i class="fas fa-external-link-alt"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+          </div>
+          </div>
+
+          <button class="carousel-arrow carousel-arrow-right" id="nextProject">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section - Attractive UI -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get In Touch</h2>
+          <div class="underline"></div>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-info-card">
+            <h3>Let's work together</h3>
+            <p>
+              Have a project in mind? I'd love to hear about it. Drop me a
+              message and I'll get back to you as soon as possible.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="contact-text">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+918866299606" class="contact-value"
+                    >+91 8866299606</a
+                  >
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-text">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Surat, India</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-text">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:soni.hardik994@gmail.com" class="contact-value">
+                    soni.hardik994@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <i class="fas fa-globe"></i>
+                </div>
+                <div class="contact-text">
+                  <span class="contact-label">Website</span>
+                  <a href="#" class="contact-value">hardiksoni</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-social">
+              <h4>Connect with me</h4>
+              <div class="social-grid">
+                <a href="#" class="social-link">
+                  <i class="fab fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-linkedin-in"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-twitter"></i>
+                  <span>Twitter</span>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-instagram"></i>
+                  <span>Instagram</span>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-stack-overflow"></i>
+                  <span>Stack Overflow</span>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-dev"></i>
+                  <span>Dev.to</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form
+            class="contact-form-card"
+            id="contactForm"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+          >
+            <h3>Send Message</h3>
+
+            <!-- Web3Forms Configuration -->
+            <input
+              type="hidden"
+              name="access_key"
+              value="a175b37a-925a-4244-8f0b-131f95664f0c"
+            />
+            <input
+              type="hidden"
+              name="subject"
+              value="New Portfolio Message from Hardik's Website"
+            />
+            <input
+              type="hidden"
+              name="from_name"
+              value="Hardik Soni Portfolio"
+            />
+            <!-- Redirect after submission -->
+            <input
+              type="hidden"
+              name="redirect"
+              value="https://yourdomain.com/thankyou.html"
+            />
+            <!-- Custom confirmation -->
+            <input
+              type="hidden"
+              name="custom_confirmation"
+              value="Thank you for reaching out! I'll get back to you within 24 hours."
+            />
+
+            <!-- Honeypot to prevent spam -->
+            <input
+              type="checkbox"
+              name="botcheck"
+              class="hidden"
+              style="display: none"
+            />
+
+            <div class="form-group">
+              <input type="text" name="name" placeholder="Your Name" required />
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+              <i class="fas fa-envelope"></i>
+            </div>
+
+            <!-- Optional: Add phone number field if you want -->
+            <div class="form-group">
+        <input type="tel" name="phone" placeholder="Phone Number (Optional)">
+        <i class="fas fa-phone"></i>
+    </div>
+            <div class="form-group">
+              <input
+                type="text"
+                name="subject"
+                placeholder="Subject"
+                required
+              />
+              <i class="fas fa-tag"></i>
+            </div>
+            <div class="form-group">
+              <textarea name="message" rows="5" placeholder="Your Message" required ></textarea>
+              <i class="fas fa-comment"></i>
+            </div>
+
+            
+
+            <button
+              type="submit"
+              class="btn btn-primary btn-full send-message-btn"
+              id="submitBtn"
+            >
+              <span class="btn-text">Send Message</span>
+              <i class="fas fa-paper-plane btn-icon"></i>
+              <span class="btn-loading" style="display: none">
+                <i class="fas fa-spinner fa-spin"></i> Sending...
+              </span>
+            </button>
+
+            <!-- Success Message (hidden by default) -->
+            <div id="formSuccess" class="form-success" style="display: none">
+              <i class="fas fa-check-circle"></i>
+              <h4>Message Sent Successfully!</h4>
+              <p>Thank you for reaching out. I'll get back to you soon.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <h3 class="footer-logo">Hardik Soni</h3>
+            <p class="footer-tagline">
+              Full-Stack Developer | MERN Stack Developer
+            </p>
+            <p class="footer-description">
+              Building scalable web applications with modern technologies.
+              Available for freelance and full-time opportunities.
+            </p>
+            <div class="footer-social">
+              <a href="#" class="footer-social-icon"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a href="#" class="footer-social-icon"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="footer-social-icon"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="footer-social-icon"
+                ><i class="fab fa-stack-overflow"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li>
+                <a href="#home"><i class="fas fa-chevron-right"></i> Home</a>
+              </li>
+              <li>
+                <a href="#about"><i class="fas fa-chevron-right"></i> About</a>
+              </li>
+              <li>
+                <a href="#skills"
+                  ><i class="fas fa-chevron-right"></i> Skills</a
+                >
+              </li>
+              <li>
+                <a href="#projects"
+                  ><i class="fas fa-chevron-right"></i> Projects</a
+                >
+              </li>
+              <li>
+                <a href="#contact"
+                  ><i class="fas fa-chevron-right"></i> Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-services">
+            <h4>Services</h4>
+            <ul>
+              <li><i class="fas fa-check-circle"></i> Web Development</li>
+              <li><i class="fas fa-check-circle"></i> MERN Stack</li>
+              <li><i class="fas fa-check-circle"></i> API Development</li>
+              <li><i class="fas fa-check-circle"></i> Cloud Deployment</li>
+              <li><i class="fas fa-check-circle"></i> UI/UX Design</li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Contact Info</h4>
+            <ul>
+              <li><i class="fas fa-map-marker-alt"></i> Surat, India</li>
+              <li><i class="fas fa-phone-alt"></i> +91-8866299606</li>
+              <li><i class="fas fa-envelope"></i> soni.hardik994@gmail.com</li>
+              <li><i class="fas fa-globe"></i> HardikSoni</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>© 2025 <strong>Hardik Soni</strong>. All rights reserved.</p>
+          </div>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
