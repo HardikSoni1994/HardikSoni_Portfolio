@@ -4,10 +4,19 @@ const nextBtn = document.getElementById('nextProject');
 const track = document.querySelector('.projects-carousel-track');
 let currentIndex = 0;
 
+// Yeh function check karega ki screen ke hisaab se kitne cards dikh rahe hain
+function getVisibleCards() {
+    if (window.innerWidth <= 768) return 1; // Mobile par 1
+    if (window.innerWidth <= 1024) return 2; // Tablet par 2
+    return 3; // Desktop par 3
+}
+
 function updateCarousel() {
     const cards = document.querySelectorAll('.project-card');
+    if (cards.length === 0) return;
+    
     const cardWidth = cards[0].offsetWidth;
-    const gap = 32; // 2rem gap
+    const gap = 32; // 2rem gap in pixels
     const moveAmount = cardWidth + gap;
     
     track.style.transform = `translateX(-${currentIndex * moveAmount}px)`;
@@ -25,7 +34,8 @@ if (prevBtn) {
 if (nextBtn) {
     nextBtn.addEventListener('click', () => {
         const cards = document.querySelectorAll('.project-card');
-        const maxIndex = cards.length - 3; // Show 3 cards at once
+        const maxIndex = cards.length - getVisibleCards(); // Dynamic calculation
+        
         if (currentIndex < maxIndex) {
             currentIndex++;
             updateCarousel();
@@ -40,12 +50,18 @@ document.addEventListener('keydown', (e) => {
         updateCarousel();
     } else if (e.key === 'ArrowRight') {
         const cards = document.querySelectorAll('.project-card');
-        const maxIndex = cards.length - 3;
+        const maxIndex = cards.length - getVisibleCards();
         if (currentIndex < maxIndex) {
             currentIndex++;
             updateCarousel();
         }
     }
+});
+
+// VERY IMPORTANT: Agar user screen size change/rotate karta hai, toh slide reset ho jaye
+window.addEventListener('resize', () => {
+    currentIndex = 0; 
+    updateCarousel();
 });
 
 // ========== LOADER ==========
